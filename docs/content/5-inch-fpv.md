@@ -4,6 +4,8 @@ In this example we will build 5 Inch FPV drone.
 
 Make sure you've completed the [Initial Setup](content/initial-setup.md) Guide before proceeding with the steps below.
 
+![Image](../static/fpv/5-inch-build.jpg)
+
 1. Get the required hardware
 2. Make Connections
 3. Configuration

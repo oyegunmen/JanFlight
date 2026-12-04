@@ -12,6 +12,7 @@
   * [Initial Setup](content/initial-setup.md)
   * [Quadcopter](content/quadcopter.md)
   * [5 Inch FPV](content/5-inch-fpv.md)
+  * [Tricopter](content/tricopter.md)
 
 * **ADDITIONAL**
   * [Basics](content/basics.md)
