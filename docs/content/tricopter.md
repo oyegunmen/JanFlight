@@ -68,7 +68,7 @@ Make sure you've completed the [Initial Setup](content/initial-setup.md) Guide b
       <td colspan="4" style="text-align: center;"><a href="https://cad.onshape.com/documents/13b92ca98a715ec362768bc7/w/cdcbe519907fcb2ad1bd072c/e/e9bbe8c9dadd1a2cd27f7e1f?renderMode=0&uiState=6b124f3a3a917049a706c769" target="_blank">View Model</a></td>
     </tr>
     <tr>
-      <td rowspan="2">Power Module</td>
+      <td>Power Module</td>
       <td>XT60 Connector</td>
       <td>1</td>
       <td>570</td>
@@ -77,10 +77,11 @@ Make sure you've completed the [Initial Setup](content/initial-setup.md) Guide b
       <td><a href="https://s.click.aliexpress.com/e/_c3ZEQCTb" target="_blank">Buy</a></td>
     </tr>
     <tr>
-      <td>Step Down, 5V, 5A</td>
+      <td>UBEC</td>
+      <td>5V, 5A</td>
       <td>1</td>
-      <td>67</td>
-      <td><a href="https://www.flyrobo.in/5a-dc-dc-mini-560-step-down-regulated-power-supply-module-3.3vand-5v-and9v-and12v?tracking=RlWmZUVohGHCRsAhWTrZyDfyKC3myArPWKC9tC7cAxOjEeW8PFqjN5SbOiOkNscf" target="_blank">Buy</a></td>
+      <td>378</td>
+      <td><a href="https://www.flyrobo.in/readytosky-5v-5a-ubec?tracking=RlWmZUVohGHCRsAhWTrZyDfyKC3myArPWKC9tC7cAxOjEeW8PFqjN5SbOiOkNscf" target="_blank">Buy</a></td>
       <td>-</td>
       <td>-</td>
     </tr>

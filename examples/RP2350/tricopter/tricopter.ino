@@ -42,8 +42,8 @@ https://ahrs.readthedocs.io/en/latest/filters/mahony.html
 //#define USE_SPI1
 
 // Choose ESC Communication Protocol
-#define USE_PWM_PC // Signal Length from 1000-2000 us; Slower
-//#define USE_ONESHOT_PC // Signal Length from 125-250 us; 8x Faster than PWM
+//#define USE_PWM_PC // Signal Length from 1000-2000 us; Slower
+#define USE_ONESHOT_PC // Signal Length from 125-250 us; 8x Faster than PWM
 
 // Choose full scale gyro range (deg/sec)
 #define GYRO_250DPS // Default
@@ -309,7 +309,7 @@ void setup() {
   //servo2.write(90);
   //servo3.write(90); 
   //servo4.write(90);
-  //delay(5);
+  delay(5);
   //Serial.println("Done.");
 
   // Arm Motors (Write lowest valid pulse)
