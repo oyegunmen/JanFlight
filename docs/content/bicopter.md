@@ -4,8 +4,6 @@ In this example we will build Bicopter.
 
 Make sure you've completed the [Initial Setup](content/initial-setup.md) Guide before proceeding with the steps below.
 
-![Image](../static/fpv/5-inch-build.jpg)
-
 1. Get the required hardware
 2. Make Connections
 3. Configuration
@@ -178,7 +176,9 @@ Make sure you've completed the [Initial Setup](content/initial-setup.md) Guide b
   </tbody>
 </table>
 
-**prices as of 8th Dec 2026*
+!> Flight was unstable and control authority was limited. I suspect that using rigid arms and higher-performing servos would have helped. I may attempt building this again in the future.
+
+**prices as of 23rd Dec 2026*
 
 ## 2. Make Connections
 
@@ -242,4 +242,4 @@ Connect your board via USB and Upload the code with calibrated IMU offset data.
 ## 6. FLY!
 Disconnect from your computer, double-check your failsafe and throttle cut switches with propellers off, verify the orientation, mount propellers, and head out for a test flight.
 
-*Last Updated: 8h Dec 2026*
+*Last Updated:23rd Dec 2026*
