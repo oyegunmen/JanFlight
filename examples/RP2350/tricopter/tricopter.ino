@@ -106,8 +106,8 @@ float Kp_pitch_angle = 0.16, Ki_pitch_angle = 0.25, Kd_pitch_angle = 0.04;
 float Kp_yaw = 0.3, Ki_yaw = 0.05, Kd_yaw = 0.00015;
 
 // IMU Error Offsets (Run calculate_IMU_error() once to get these, then hardcode)
-float AccErrorX = -0.07, AccErrorY = 0.03, AccErrorZ = 0.06;
-float GyroErrorX = -1.23, GyroErrorY = 5.39, GyroErrorZ = 2.26;
+float AccErrorX = 0.00, AccErrorY = 0.00, AccErrorZ = 0.00;
+float GyroErrorX = 0.00, GyroErrorY = 0.00, GyroErrorZ = 0.00;
 
 // Data Logging frequency for troubleshooting (Higher the value, higher the stress on your MCU)
 const int data_print_rate = 50;
@@ -656,8 +656,8 @@ void controlMixer() {
   m3_command_scaled = thro_des + pitch_PID           ; // Back Right
   //m4_command_scaled = thro_des + pitch_PID + roll_PID - yaw_PID; // Back Left
 
-  s1_command_scaled = 0.5 + (yaw_PID * 0.5); // Centered
-  //s2_command_scaled = 0.5; // Centered
+  s1_command_scaled = 0.5 + (yaw_PID); // Centered
+  //s2_command_scaled = 0.5 + pitch_PID - yaw_PID; // Centered
   //s3_command_scaled = 0.5; // Centered
   //s4_command_scaled = 0.5; // Centered
 }
@@ -672,6 +672,8 @@ void scaleCommands() {
   // Scale servos to 0-180 degrees
   s1_command_PWM = constrain(s1_command_scaled*180, 0, 180);
   //s2_command_PWM = constrain(s2_command_scaled*180, 0, 180);
+  //s3_command_PWM = constrain(s3_command_scaled*180, 0, 180);
+  //s4_command_PWM = constrain(s4_command_scaled*180, 0, 180);
 }
 
 // Arming, disarming and Kill Switch

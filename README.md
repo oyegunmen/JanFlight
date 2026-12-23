@@ -72,7 +72,7 @@ Here’s the current feature roadmap and build status:
 
 ## Testing
 The code is tested on following builds.
-- [x] QuadCopter (Publishing video soon)
+- [x] QuadCopter
 - [x] Plane
 
 Other configurations are also planned, full list and build status can be [found here](https://janflight.in/#/content/initial-setup#example-guides).
