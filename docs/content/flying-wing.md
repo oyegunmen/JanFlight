@@ -189,11 +189,14 @@ Make sure you've completed the [Initial Setup](content/initial-setup.md) Guide b
 
 Foam based structure is cheapest and fastest way to build the model.
 
-3 mm thick depron foam sheet of size 900*900 mm is more than sufficient to build the structure. Do not buy EPS foam sheet as they are not the right material for building RC models.
+Single 3 mm thick depron foam sheet of size 900*900 mm is more than sufficient to build the airframe. Avoid using EPS foam sheets, as they are not suitable for building RC models.
 
-Just print this PDF file in A1 size paper, or cut the pdf into A4 size pages online via online website and print them on A4 paper then join them together using pins on depron sheet and cut the parts.
+- Download the PDF and print it on A1-size paper. Alternatively, use an online PDF-splitting tool to divide the plans into A4-sized pages. Print them and carefully join the pages together.
+- Place the paper templates over the Depron sheet and secure them using pins. Cut out all the individual parts.
+- Join the cut-out foam pieces using suitable foam-compatible glue.
+- Apply fiber tape wherever necessary, particularly along the wings and other load-bearing sections, to improve structural strength and rigidity.
 
-Then join the parts using glue, use **fiber tape** wherever needed to make wings structurally strong.
+Take your time with alignment and assembly, as a straight and symmetrical airframe will make a significant difference to the aircraft's flight performance.
 
 ![Image](../static/flying-wing/flying-wing.jpg)
 ![Image](../static/flying-wing/flying-wing-cutting.jpg)
