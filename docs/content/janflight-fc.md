@@ -11,14 +11,14 @@ The objective while designing this flight controller was design which is easily 
 
 This is 10DOF flight controller with upto 16 MB of external QSPI flash and 520 KB of on-chip SRAM.
 
-- **MCU**:RP2350B
+- **MCU**: RP2350B
 - **IMU**: SM6DSO / LSM6DSRTR / LSM6DS3TR-C (Based on stock availability)
 - **Magnetometer**: MMC5603NJ
 - **Barometer**: BMP580
 - 12 Motor/Servo PWM Pins
 - SD Card Logging
 - External Battery voltage sensing
-- 4 Layer PCB, 52x52 mm size with 45x45 mm mounting hole pattern
+- 4 Layer PCB, 52x52 mm size with 45x45 mm mounting hole pattern of M3 size
 
 ## Schematic Diagram
 
