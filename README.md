@@ -100,7 +100,7 @@ This is 10DOF flight controller with upto 16 MB of external QSPI flash and 520 K
 - External Battery voltage sensing
 - 4 Layer PCB, 52x52 mm size with 45x45 mm mounting hole pattern
 
-Explore the interactive [KiCad schematics](https://janflight.in/#/content/janflight-fc.md) here to dive into the circuit design, inspect individual components, and understand.
+Explore the interactive [KiCad schematics](https://janflight.in/#/content/janflight-fc.md) here to dive into the circuit design.
 
 ## Video Tutorials
 
