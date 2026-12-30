@@ -90,8 +90,8 @@ Here are the current and planned build guides list:
 - [x] [5 Inch FPV](content/5-inch-fpv.md) 
 - [x] [Tricopter](content/tricopter.md)
 - [x] [Bicopter](content/bicopter.md) 
+- [x] Flying Wing(content/flying-wing.md) (Work in Progress)
 - [ ] Monocopter
-- [ ] Plane 
 - [ ] Tailsitter
 
-*Last Updated: 5th Dec 2026*
+*Last Updated: 30th Dec 2026*

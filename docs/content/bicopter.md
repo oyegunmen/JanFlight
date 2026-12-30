@@ -4,6 +4,8 @@ In this example we will build Bicopter.
 
 Make sure you've completed the [Initial Setup](content/initial-setup.md) Guide before proceeding with the steps below.
 
+![Image](../static/bicopter/bicopter-build.jpg)
+
 1. Get the required hardware
 2. Make Connections
 3. Configuration
@@ -126,21 +128,21 @@ Make sure you've completed the [Initial Setup](content/initial-setup.md) Guide b
     </tr>
     <tr>
       <td rowspan="2">RS2205 2300kV (Buy 2 x CW and 2 x CCW)</td>
-      <td>2</td>
+      <td>1</td>
       <td>729</td>
       <td><a href="https://www.flyrobo.in/2205-2300kv-brushless-motor-for-drone-cwclockwise-direction?tracking=RlWmZUVohGHCRsAhWTrZyDfyKC3myArPWKC9tC7cAxOjEeW8PFqjN5SbOiOkNscf" target="_blank">Buy</a></td>
       <td  rowspan="2">32.66</td>
       <td rowspan="2"><a href="https://s.click.aliexpress.com/e/_c3SYtzRn" target="_blank">Buy</a></td>
     </tr>
     <tr>
-      <td>2</td>
+      <td>1</td>
       <td>729</td>
       <td><a href="https://www.flyrobo.in/2205-2300kv-brushless-motor-for-drone-cwclockwise-direction?tracking=RlWmZUVohGHCRsAhWTrZyDfyKC3myArPWKC9tC7cAxOjEeW8PFqjN5SbOiOkNscf" target="_blank">Buy</a></td>
     </tr>
     <tr>
       <td>Servo Motor</td>
       <td>MG90S Metal Gear 180 degrees</td>
-      <td>1</td>
+      <td>2</td>
       <td>249</td>
       <td><a href="https://www.flyrobo.in/mg90s_metal_gear_micro_servo_for_rc_model?tracking=RlWmZUVohGHCRsAhWTrZyDfyKC3myArPWKC9tC7cAxOjEeW8PFqjN5SbOiOkNscf" target="_blank">Buy</a></td>
       <td>1.09</td>
@@ -195,6 +197,7 @@ Refer to following diagram for the orientation of the bicopter drone.
 For connecting ESC signal wires to flight controller refer to tables ([Pico](content/rp2350-hardware-setup?id=wiring) / [ESP32](content/esp32-hardware-setup?id=wiring) / [STM32](http://localhost:3000/#/content/stm32-hardware-setup?id=wiring)) of your target board. You may need to purchase appropriate connector for making connection between ESC and flight controller.
 
 ## 3. Configuration
+
 Download [RP2350](https://github.com/oyegunmen/JanFlight/blob/main/src/RP2350/JanFlight_v1.0.0/JanFlight_v1.0.0.ino) / [ESP32](https://github.com/oyegunmen/JanFlight/blob/main/src/ESP32/JanFlight_v1.0.0/JanFlight_v1.0.0.ino) / [STM32](https://github.com/oyegunmen/JanFlight/blob/main/src/STM32/JanFlight_v1.0.0/JanFlight_v1.0.0.ino) based firmware from GitHub.
 
 Default example code is avilable for [RP2350](https://github.com/oyegunmen/JanFlight/blob/main/examples/RP2350/bicopter/bicopter.ino), for other boards you may need to make appropriate changes in code.
@@ -220,7 +223,7 @@ Default example code is avilable for [RP2350](https://github.com/oyegunmen/JanFl
 
 <!-- tabs:end -->
 
-b) **Adjust the Control Mixer (Optional):** Keep the default settings if you are building a standard QuadX drone. Locate the `controlMixer()` function and modify the `+ / -` signs to reflect your custom motor placement.
+b) **Adjust the Control Mixer (Optional):** Locate the `controlMixer()` function and modify the `+ / -` signs to reflect your custom motor placement.
 
 ## 4. Calibrate
 
@@ -235,11 +238,13 @@ Open the Serial Monitor, copy the printed offset values into the error variables
 !> Ensure the initial IMU offset errors in Section 3 are set to zero to allow for accurate calibration.
 
 ## 5. Compile & Upload
+
 Connect your board via USB and Upload the code with calibrated IMU offset data.
 
 !> You may need to tune the PID parameters in `Section 3` of the code to achieve optimal flight stability. If the drone feels sluggish or unresponsive, adjust these values to suit your specific build.
 
 ## 6. FLY!
+
 Disconnect from your computer, double-check your failsafe and throttle cut switches with propellers off, verify the orientation, mount propellers, and head out for a test flight.
 
 *Last Updated:23rd Dec 2026*

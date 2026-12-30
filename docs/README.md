@@ -4,6 +4,8 @@ JanFlight is a toolkit for building DIY flight controllers using STM32, ESP32, o
 
 This is for hobbyists, tinkerers, DIY enthusiasts and ofcourse, non-coders too. Everything is kept as simple and approachable as possible. That said, don't just blindly copy-paste, I encourage you to ask why things are done in a certain way, to understand low level working. 
 
+An advanced-stage [Flight Controller PCB](content/janflight-fc.md) design is also available for you to explore, learn from, and experiment with. Designed with a focus on hackability, and cost-effectiveness.
+
 The goal is anyone should be able to build a working flight controller for under $10, using off the shelf development boards and sensor breakout boards and learn the basics.
 
 If you like JanFlight, please give it a ☆ star on [GitHub](https://github.com/oyegunmen/JanFlight).
@@ -45,10 +47,13 @@ If you just want to fly without caring how the PID loops work, a commercial flig
 
 The code is tested on following builds.
 
-- [x] QuadCopter
-- [x] Plane
-
-Other configurations are also planned, full list and build status can be [found here](content/initial-setup#example-guides).
+- [x] [Quadcopter](content/quadcopter.md)
+- [x] [5 Inch FPV](content/5-inch-fpv.md) 
+- [x] [Tricopter](content/tricopter.md)
+- [x] [Bicopter](content/bicopter.md) 
+- [x] [Flying Wing](content/flying-wing.md) (Work in Progress)
+- [ ] Monocopter
+- [ ] Tailsitter
 
 ## Functions
 

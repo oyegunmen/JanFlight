@@ -13,6 +13,8 @@ JanFlight is a toolkit for building DIY flight controllers using STM32, ESP32, o
 
 This is for hobbyists, tinkerers, DIY enthusiasts and ofcourse, non-coders too. Everything is kept as simple and approachable as possible. That said, don't just blindly copy-paste, I encourage you to ask why things are done in a certain way, to understand low level working. 
 
+An advanced-stage [Flight Controller PCB](#janflight-fc-pcb) design is also available for you to explore, learn from, and experiment with. Designed with a focus on hackability, and cost-effectiveness.
+
 The goal is anyone should be able to build a working flight controller for under $10, using off the shelf development boards and sensor breakout boards and learn the basics.
 
 If you like JanFlight, please give it a ☆ star on [GitHub](https://github.com/oyegunmen/JanFlight).
@@ -71,11 +73,34 @@ Here’s the current feature roadmap and build status:
     - [ ] EKF 
 
 ## Testing
-The code is tested on following builds.
-- [x] QuadCopter
-- [x] Plane
 
-Other configurations are also planned, full list and build status can be [found here](https://janflight.in/#/content/initial-setup#example-guides).
+The code is tested on following builds.
+
+- [x] [Quadcopter](https://janflight.in/#/content/quadcopter.md)
+- [x] [5 Inch FPV](https://janflight.in/#/content/5-inch-fpv.md) 
+- [x] [Tricopter](https://janflight.in/#/content/tricopter.md)
+- [x] [Bicopter](https://janflight.in/#/content/bicopter.md) 
+- [x] [Flying Wing](https://janflight.in/#/content/flying-wing.md) (Work in Progress)
+- [ ] Monocopter
+- [ ] Tailsitter
+
+## JanFlight FC PCB
+
+![Image](docs/static/janflight-fc/janflight_FC_v1.0_Front_View_REV_v1.0.png)
+![Image](docs/static/janflight-fc/janflight_FC_v1.0_Rear_View_REV_v1.0.png)
+
+This is 10DOF flight controller with upto 16 MB of external QSPI flash and 520 KB of on-chip SRAM.
+
+- **MCU**:RP2350B MCU
+- **IMU**: SM6DSO / LSM6DSRTR / LSM6DS3TR-C (Based on stock availability)
+- **Magnetometer**: MMC5603NJ
+- **Barometer**: BMP580
+- 12 Motor/Servo PWM Pins
+- SD Card Logging
+- External Battery voltage sensing
+- 4 Layer PCB, 52x52 mm size with 45x45 mm mounting hole pattern
+
+Explore the interactive [KiCad schematics](https://janflight.in/#/content/janflight-fc.md) here to dive into the circuit design, inspect individual components, and understand.
 
 ## Video Tutorials
 

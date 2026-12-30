@@ -97,7 +97,7 @@ Make sure you've completed the [Initial Setup](content/initial-setup.md) Guide b
     <tr>
       <td rowspan="6">BLDC Motors</td>
       <td>Emax ECOII-2807-1300KV</td>
-      <td>4</td>
+      <td>3</td>
       <td>1890</td>
       <td><a href="https://quartzcomponents.com/products/emax-ecoii-2807-1300kv-brushless-high-speed-dc-motor-for-drone?sca_ref=12138096.It1xJN1aww" target="_blank">Buy</a></td>
       <td>-</td>
@@ -105,14 +105,14 @@ Make sure you've completed the [Initial Setup](content/initial-setup.md) Guide b
     </tr>
     <tr>
       <td>T-MOTOR VELOX V2 V2207.5 1950KV</td>
-      <td>4</td>
+      <td>3</td>
       <td>1980</td>
       <td><a href="https://quartzcomponents.com/products/t-motor-velox-v2-v2207-5-1950kv-fpv-motor?pr_prod_strat=similar&pr_rec_id=00374a338&pr_rec_pid=8704253690090&pr_ref_pid=8704253886698&pr_seq=uniform&sca_ref=12138096.It1xJN1aww" target="_blank">Buy</a></td>
       <td>-</td>
       <td>-</td>
     </tr>
     <tr>
-      <td>4 x T-Motor V2207 3.0 1750KV</td>
+      <td>3 x T-Motor V2207 3.0 1750KV</td>
       <td>1</td>
       <td>-</td>
       <td>-</td>
@@ -120,7 +120,7 @@ Make sure you've completed the [Initial Setup](content/initial-setup.md) Guide b
       <td><a href="https://s.click.aliexpress.com/e/_c4SfJuIp" target="_blank">Buy</a></td>
     </tr>
     <tr>
-      <td>4 x Emax ECO II Series 2207 2400KV</td>
+      <td>3 x Emax ECO II Series 2207 2400KV</td>
       <td>1</td>
       <td>-</td>
       <td>-</td>
@@ -136,7 +136,7 @@ Make sure you've completed the [Initial Setup](content/initial-setup.md) Guide b
       <td rowspan="2"><a href="https://s.click.aliexpress.com/e/_c3SYtzRn" target="_blank">Buy</a></td>
     </tr>
     <tr>
-      <td>2</td>
+      <td>1</td>
       <td>729</td>
       <td><a href="https://www.flyrobo.in/2205-2300kv-brushless-motor-for-drone-cwclockwise-direction?tracking=RlWmZUVohGHCRsAhWTrZyDfyKC3myArPWKC9tC7cAxOjEeW8PFqjN5SbOiOkNscf" target="_blank">Buy</a></td>
     </tr>
@@ -221,7 +221,7 @@ Default example code is avilable for [RP2350](https://github.com/oyegunmen/JanFl
 
 <!-- tabs:end -->
 
-b) **Adjust the Control Mixer (Optional):** Keep the default settings if you are building a standard QuadX drone. Locate the `controlMixer()` function and modify the `+ / -` signs to reflect your custom motor placement.
+b) **Adjust the Control Mixer (Optional):** Locate the `controlMixer()` function and modify the `+ / -` signs to reflect your custom motor placement.
 
 ## 4. Calibrate
 
