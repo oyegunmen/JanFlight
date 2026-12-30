@@ -91,7 +91,7 @@ The code is tested on following builds.
 
 This is 10DOF flight controller with upto 16 MB of external QSPI flash and 520 KB of on-chip SRAM.
 
-- **MCU**:RP2350B
+- **MCU**: RP2350B
 - **IMU**: SM6DSO / LSM6DSRTR / LSM6DS3TR-C (Based on stock availability)
 - **Magnetometer**: MMC5603NJ
 - **Barometer**: BMP580
